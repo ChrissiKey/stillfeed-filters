@@ -137,7 +137,11 @@
         "[data-testid=\"reply\"]",
         "[data-testid=\"retweet\"]",
         "[aria-label=\"Reply\"]",
-        "[aria-label=\"Antworten\"]"
+        "[aria-label=\"Antworten\"]",
+        "article [role=\"group\"] [aria-label$=\"Antworten\"]",
+        "article [role=\"group\"] [aria-label$=\"Reposten\"]",
+        "article [role=\"group\"] [aria-label$=\"Reply\" i]",
+        "article [role=\"group\"] [aria-label$=\"Repost\" i]"
       ],
       "allowInputPaths": [
         "/i/flow/login",
@@ -150,12 +154,18 @@
       "messenger": [],
       "reactions": [
         "[data-testid=\"like\"]",
-        "[data-testid=\"unlike\"]"
+        "[data-testid=\"unlike\"]",
+        "article [role=\"group\"] [aria-label$=\"Gefällt mir\"]",
+        "article [role=\"group\"] [aria-label$=\"Like\" i]",
+        "article [role=\"group\"] [aria-label$=\"Liked\" i]"
       ],
       "replyTexts": [],
       "css": [
         "article [role=\"group\"] > div:has([data-testid=\"reply\"]) { display: none !important; }",
         "article [role=\"group\"] > div:has([data-testid=\"retweet\"]) { display: none !important; }",
+        "article [role=\"group\"] > div:has([aria-label$=\"Antworten\"]), article [role=\"group\"] > div:has([aria-label$=\"Reposten\"]) { display: none !important; }",
+        "article [role=\"group\"] > div:has([aria-label$=\"Reply\" i]), article [role=\"group\"] > div:has([aria-label$=\"Repost\" i]) { display: none !important; }",
+        "article [role=\"group\"] > div:has(a[href$=\"/analytics\"]) { display: none !important; }",
         "article [role=\"group\"] { justify-content: center !important; gap: 36px !important; }",
         "article [role=\"group\"] > div { flex: 0 0 auto !important; }"
       ],
@@ -349,7 +359,7 @@
     }
   },
   "app": {
-    "latestVersion": "0.60.11",
+    "latestVersion": "0.60.12",
     "url": "https://github.com/ChrissiKey/stillfeed-app/releases/latest"
   }
 }
