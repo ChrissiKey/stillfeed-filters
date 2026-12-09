@@ -166,7 +166,6 @@
         "article [role=\"group\"] > div:has([data-testid=\"retweet\"]) { display: none !important; }",
         "article [role=\"group\"] > div:has([aria-label$=\"Antworten\"]), article [role=\"group\"] > div:has([aria-label$=\"Reposten\"]) { display: none !important; }",
         "article [role=\"group\"] > div:has([aria-label$=\"Reply\" i]), article [role=\"group\"] > div:has([aria-label$=\"Repost\" i]) { display: none !important; }",
-        "article [role=\"group\"] > div:has(a[href$=\"/analytics\"]) { display: none !important; }",
         "article [role=\"group\"] { justify-content: center !important; gap: 36px !important; }",
         "article [role=\"group\"] > div { flex: 0 0 auto !important; }"
       ],
@@ -360,7 +359,7 @@
     }
   },
   "app": {
-    "latestVersion": "0.60.14",
+    "latestVersion": "0.60.16",
     "url": "https://github.com/ChrissiKey/stillfeed-app/releases/latest"
   }
 }
