@@ -117,7 +117,8 @@
       ],
       "post": [
         "article[data-testid=\"tweet\"]",
-        "[data-testid=\"cellInnerDiv\"]"
+        "[data-testid=\"cellInnerDiv\"]",
+        "article"
       ],
       "feed": [
         "[data-testid=\"primaryColumn\"]",
@@ -359,7 +360,7 @@
     }
   },
   "app": {
-    "latestVersion": "0.60.12",
+    "latestVersion": "0.60.13",
     "url": "https://github.com/ChrissiKey/stillfeed-app/releases/latest"
   }
 }
